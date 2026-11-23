@@ -24,14 +24,12 @@ for word, count in word_count.items():
 
 # Display unigram probabilities
 print("Unigram Probability")
-print("-------------------")
 
 for word, prob in unigram_prob.items():
     print(f"{word}: {prob:.4f}")
 
 # Calculate probability of each sentence
 print("\nProbability of the Sentences")
-print("----------------------------")
 
 for s in sentence:
 
