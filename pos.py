@@ -9,10 +9,12 @@ text = "The student is studying in the library."
 word = nltk.word_tokenize(text)
 pos_tag = nltk.pos_tag(word)
 
-print("original text", text)
+# print("original text", text)
 
-print("pos tagging", pos_tag)
+# print("pos tagging", pos_tag)
 
+for word, tag in pos_tag:
+    print(f"{word}: {tag}")
 
 # """
 # NN
